@@ -3,3 +3,6 @@
 **state:** Um state é um objeto React que guarda um valor a ser usado e uma função que o altera. Quando o state muda, a página é renderizada novamente.  [Link](https://www.w3schools.com/react/react_state.asp)
 
 **effect:** Permite executar um efeito colateral em um componente, ditando o que acontece assim como um objeto que, quando atualizado, dispara o efeito.  [Link](https://pt-br.reactjs.org/docs/hooks-effect.html)
+
+
+**Notes:**  Pesquisar JSON Server
