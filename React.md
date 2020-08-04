@@ -5,4 +5,8 @@
 **effect:** Permite executar um efeito colateral em um componente, ditando o que acontece assim como um objeto que, quando atualizado, dispara o efeito.  [Link](https://pt-br.reactjs.org/docs/hooks-effect.html)
 
 
-**Notes:**  Pesquisar JSON Server [Link](https://github.com/typicode/json-server)
+## **Notes:**  
+
+Pesquisar **JSON Server** [Link](https://github.com/typicode/json-server)
+
+**Concurrently** [Link](https://www.npmjs.com/package/concurrently)
