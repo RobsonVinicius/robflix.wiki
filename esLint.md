@@ -62,4 +62,4 @@ What format do you want your config file to be in?
 ### Atalhos
 
 CTRL + P 
->>ESLint: Fix Auto-Fixable Problems - Resolve os problemas básicos
+(>)ESLint: Fix Auto-Fixable Problems - Resolve os problemas básicos
