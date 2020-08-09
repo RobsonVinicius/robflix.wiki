@@ -14,7 +14,7 @@
 $ npx eslint --init
 
 How would you like to use ESLint? 
-  > To check syntax, find problems, and enforce code style
+  (>) To check syntax, find problems, and enforce code style
 
 
 ***
