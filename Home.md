@@ -2,6 +2,7 @@
 
 Rodando server and start
 
+./package.json >>
 "scripts": {
     "server": "node ./server.js",    
     "dev": "concurrently \"react-scripts start\" \"yarn run server\"",
