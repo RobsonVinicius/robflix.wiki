@@ -1,3 +1,6 @@
+## Instalação:
+
+
 `npm install eslint --save-dev`
 
 `# or`
@@ -55,3 +58,8 @@ Which style guide do you want to follow?
 What format do you want your config file to be in?
   > Javascript
 
+
+### Atalhos
+
+CTRL + P 
+> ESLint: Fix Auto-Fixable Problems - Resolve os problemas básicos
