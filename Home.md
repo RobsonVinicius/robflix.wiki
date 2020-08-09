@@ -1,3 +1,16 @@
+yarn run dev 
+
+Rodando server and start
+
+"scripts": {
+    "server": "node ./server.js",    
+    "dev": "concurrently \"react-scripts start\" \"yarn run server\"",
+    "start": "yarn run server",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+}
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
